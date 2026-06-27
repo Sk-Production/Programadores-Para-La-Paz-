@@ -1,0 +1,13 @@
+¿Qué hace esta ruta?
+
+La ruta **POST /reporte** sirve para recibir información que envía un usuario 
+y procesarla en el servidor. Generalmente se utiliza para registrar nuevos 
+datos, como un reporte, una solicitud o un formulario.
+
+¿Para qué podría servir en una aplicación comunitaria?
+
+Podría usarse para que los habitantes de una comunidad reporten problemas 
+como daños en las vías, fallas en el alumbrado público, acumulación de basura 
+o cualquier otra situación que necesite ser atendida. Así la información queda 
+registrada y puede ser revisada por los responsables.
+
